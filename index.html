@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4ecdf">
+  <title>دعوة خطوبة سما ومازن</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <audio id="music" src="audio/07.El_Leila.mp3" preload="auto" loop></audio>
+
+  <section class="cover" id="cover">
+    <div class="cover-frame">
+      <div class="top-flourish">❀</div>
+      <p class="cover-kicker">بكل الحب..</p>
+      <button class="bouquet-button" id="openInvite" aria-label="اضغطي على البوكيه لفتح الدعوة">
+        <img src="assets/1c72e34492d516833a9411ebcbc35294.jpg" alt="بوكيه ورد بيج مربوط بشريطة">
+        <span class="bouquet-shine"></span>
+      </button>
+      <p class="tap-hint">اضغطي على البوكيه</p>
+      <h1 class="cover-names" dir="ltr">Sama <i>&</i> Mazen</h1>
+      <div class="cover-rule"><span>♡</span></div>
+      <p class="cover-foot">فرحتنا تحلى بوجودكم</p>
+    </div>
+    <div class="ambient ambient-a"></div>
+    <div class="ambient ambient-b"></div>
+  </section>
+
+  <main class="invite hidden" id="invite">
+    <header class="hero">
+      <div class="corner corner-a">❀</div>
+      <div class="corner corner-b">❀</div>
+      <p class="kicker">بسم الله نبدأ حكاية جديدة</p>
+      <h1 class="names" dir="ltr">Sama <span>&</span> Mazen</h1>
+      <p class="hero-copy">بكل الحب والفرحة، يسعدنا أن نشارككم لحظة من أجمل لحظاتنا،<br>
+        وأن تكونوا معنا شهودًا على بداية حكاية جديدة.</p>
+      <div class="heart-divider"><span>♡</span></div>
+    </header>
+
+    <section class="story section-card">
+      <div class="section-heading">
+        <span class="mini-flower">✿</span>
+        <h2>حكايتنا الصغيرة</h2>
+        <p>كبرنا.. وكبرت معانا الأحلام، والنهارده بنبدأ حكاية جديدة.</p>
+      </div>
+      <div class="video-frame">
+        <img src="assets/361101d4-d171-40c8-85ff-f095f9818d9e.webp"
+          alt="مشهد متحرك لسما ومازن وهما طفلان في أجواء رومانسية">
+        <span class="video-label">ذكرى من أول الحكاية</span>
+      </div>
+    </section>
+
+    <section class="countdown-section section-card">
+      <p class="kicker">والفرحة قربت</p>
+      <h2>باقي على يومنا الجميل</h2>
+      <div class="countdown" id="countdown" aria-live="polite">
+        <div class="count-unit"><strong id="days">--</strong><span>يوم</span></div>
+        <div class="count-unit"><strong id="hours">--</strong><span>ساعة</span></div>
+        <div class="count-unit"><strong id="minutes">--</strong><span>دقيقة</span></div>
+        <div class="count-unit"><strong id="seconds">--</strong><span>ثانية</span></div>
+      </div>
+      <p class="countdown-note" id="countdownNote">مستنيينكم تشاركونا فرحتنا</p>
+    </section>
+
+    <section class="event section-card">
+      <p class="kicker">يسعدنا حضوركم ومشاركتكم</p>
+      <h2>فرحة خطوبتنا</h2>
+      <div class="event-details">
+        <div class="detail">
+          <span class="detail-icon">✧</span>
+          <span class="detail-label">التاريخ</span>
+          <strong>الخميس، ٧ يناير ٢٠٢٧</strong>
+        </div>
+        <div class="detail">
+          <span class="detail-icon">◷</span>
+          <span class="detail-label">الوقت</span>
+          <strong>الساعة ٦:٠٠ مساءً</strong>
+        </div>
+        <div class="detail">
+          <span class="detail-icon">⌖</span>
+          <span class="detail-label">المكان</span>
+          <strong>قاعة رويال - دار لامور</strong>
+        </div>
+      </div>
+      <a class="map-link" href="https://maps.app.goo.gl/v3GGb3BwQU5LxBSb7" target="_blank" rel="noopener">
+        <span>⌖</span> عرض موقع القاعة على الخريطة
+      </a>
+    </section>
+
+    <section class="closing">
+      <div class="closing-flower">✿</div>
+      <p>وجودكم بيننا هو أجمل هدية،<br>وبدعواتكم تكتمل فرحتنا.</p>
+      <h2 dir="ltr">Sama <span>&</span> Mazen</h2>
+      <small>بكل الحب.. ننتظركم</small>
+    </section>
+    <button class="close-invite" id="closeInvite">إغلاق الدعوة</button>
+    <footer>♡ بكل الحب والامتنان ♡</footer>
+  </main>
+  <div class="sound-hint" id="soundHint">♫</div>
+  <script src="script.js"></script>
+</body>
+
+</html>
